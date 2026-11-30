@@ -1,16 +1,26 @@
-## Hi there 👋
 
-<!--
-**suhas14-hub/suhas14-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# Hi there! 👋 I'm Suhas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 Student | Aspiring Web Developer
+
+### About Me
+- 🌱 I'm currently learning Programming and Web Development.
+- 💻 Interested in Web Development and Technology.
+- 🚀 Exploring GitHub and Open Source.
+- 🎯 My goal is to become a skilled Web Developer.
+
+### Skills & Technologies
+- C
+- Java
+- Python
+- HTML
+- CSS
+- Git & GitHub
+
+### Connect With Me
+- GitHub: [@suhas14-hub](
+https://github.com/suhas14-hub)
+
+---
+⭐ Thanks for visiting my profile!
