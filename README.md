@@ -41,19 +41,6 @@
 
 ---
 
-### 📈 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=suhas14-hub&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suhas14-hub&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=suhas14-hub&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 ### 🚀 Currently Working On
 - 🧹 Data cleaning and exploratory data analysis (EDA) with Pandas
 - 🗄️ SQL queries: joins, aggregations, subqueries
